@@ -2,8 +2,8 @@
 
 import chromadb
 from typing import List
-from .config import CHROMA_COLLECTION_NAME
-from .embedding import EmbeddingModel
+from lib.rule_rag.config import CHROMA_COLLECTION_NAME
+from lib.rule_rag.embedding import EmbeddingModel
 
 class VectorDBManager:
     """Manages ChromaDB connection, ingestion, and retrieval operations."""

@@ -9,10 +9,9 @@ dependencies = [
     "dotenv>=0.9.9",
     "flask>=3.1.2",
     "flask-cors>=6.0.1",
-    "google-genai>=0.1.0",
     "ipykernel>=7.1.0",
     "langchain>=1.0.7",
-    "langchain-ollama>=1.0.0",
-    "ollama>=0.6.1",
+    "langchain-ollama>=1.0.0",  
+    "ollama>=0.6.1",            
     "sentence-transformers>=5.1.2",
 ]

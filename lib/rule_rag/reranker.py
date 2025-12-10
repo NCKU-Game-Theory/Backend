@@ -2,7 +2,7 @@
 
 from sentence_transformers import CrossEncoder
 from typing import List, Tuple
-from .config import CROSS_ENCODER_MODEL_NAME
+from lib.rule_rag.config import CROSS_ENCODER_MODEL_NAME
 
 class CrossEncoderModel:
     """Singleton wrapper for the Cross-Encoder model."""

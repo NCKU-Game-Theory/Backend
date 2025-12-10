@@ -1,7 +1,7 @@
 # lib/rule-rag/ingestion_service.py
 
-from .db_manager import VectorDBManager
-from .chunker import DocChunker
+from lib.rule_rag.db_manager import VectorDBManager
+from lib.rule_rag.chunker import DocChunker
 from typing import List
 
 class DataIngestionService:

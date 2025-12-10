@@ -2,7 +2,7 @@
 
 from sentence_transformers import SentenceTransformer
 from typing import List
-from .config import EMBEDDING_MODEL_NAME
+from lib.rule_rag.config import EMBEDDING_MODEL_NAME
 
 class EmbeddingModel:
     """Singleton wrapper for the SentenceTransformer model."""

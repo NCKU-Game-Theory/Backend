@@ -1,11 +1,11 @@
 # Author : zhenhong
-# 2025/12/08 Mon 01:45:03
+# 2025/12/10 Wed 11:20:03
 # lib/rule-rag/service.py
 
-from .db_manager import VectorDBManager
-from .reranker import CrossEncoderModel
-from .llm_client import LLMClient
-from .config import RETRIEVAL_K, RERANK_K
+from lib.rule_rag.db_manager import VectorDBManager
+from lib.rule_rag.reranker import CrossEncoderModel
+from lib.rule_rag.llm_client import LLMClient
+from lib.rule_rag.config import RETRIEVAL_K, RERANK_K
 from typing import Dict, Any
 
 class RAGService:
